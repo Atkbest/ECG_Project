@@ -1,0 +1,25 @@
+# Normalize all text files to LF on commit
+* text=auto eol=lf
+
+# Force these to always be LF
+*.sv        text eol=lf
+*.v         text eol=lf
+*.vh        text eol=lf
+*.c         text eol=lf
+*.h         text eol=lf
+*.s         text eol=lf
+*.py        text eol=lf
+*.md        text eol=lf
+*.scala     text eol=lf
+*.ld        text eol=lf
+
+# Treat these as binary (no line-ending conversion)
+*.bin       binary
+*.elf       binary
+*.o         binary
+*.coe       text eol=lf
+*.jpeg      binary
+*.png       binary
+*.pptx      binary
+*.pdf       binary
+*.xcix      binary
