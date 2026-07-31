@@ -1,6 +1,6 @@
 # ECG SoC — Real-Time QRS Detector with Power-Failure Checkpointing
 
-**IIIT Delhi · AMS Lab · Summer Internship 2025**  
+**IIIT Delhi · AMS Lab · Summer Internship 2026**  
 **Supervisor:** Prof. Sujay Deb  
 **Platform:** Xilinx Zynq-7000 (FPGA + ARM/VexRiscv soft-core)
 
