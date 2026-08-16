@@ -1,16 +1,14 @@
 `timescale 1ns / 1ps
-// ======================================================================
 // checkpoint_spi.v
 // NVM SPI Master (50 MHz)
 //
 // Converts 16-bit (or 8-bit) parallel requests from the FSM into 
 // serial SPI Mode 0 waveforms. 
 // Uses explicit CS_n control passed directly from the Checkpoint FSM.
-// ======================================================================
 module checkpoint_spi(
     input  wire        clk,           
     input  wire        rst_n,         
-    // --- Checkpoint FSM Interface ---
+    // Checkpoint FSM Interface 
     input  wire         i_nvm_cs_n,    // FSM explicitly controls CS framing
     input  wire         i_is_8bit,     // FSM dictates 8-bit or 16-bit shift
     input  wire         nvm_req,       
@@ -18,7 +16,7 @@ module checkpoint_spi(
     output reg          nvm_ready,     // Pulses ONLY when shift is complete
     output reg   [15:0] nvm_data_rx,   
     output reg          nvm_rvalid,    
-    // --- Physical SPI Pins (To External Flash) ---
+    // Physical SPI Pins (To External Flash) 
     output reg          spi_sck,
     output reg          spi_mosi,
     input  wire          spi_miso,
